@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "ISS Microbiome Models"
+type: software
+abstract: "Genome-scale metabolic models and analysis code for the microbial community of the International Space Station, used to predict who feeds whom."
+authors:
+  - given-names: "Rachita K"
+    family-names: "Kumar"
+  - given-names: "Nitin"
+    family-names: "Singh"
+  - given-names: "Sanjaay"
+    family-names: "Balakrishnan"
+  - given-names: "Ceth W."
+    family-names: "Parker"
+  - given-names: "Karthik"
+    family-names: "Raman"
+  - given-names: "Kasthuri"
+    family-names: "Venkateswaran"
+repository-code: "https://github.com/RamanLab/Metabolic-Modelling-of-the-ISS-Microbiome"
+url: "https://ramanlab.github.io/software/iss-microbiome-models/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Metabolic modeling of the International Space Station microbiome reveals key microbial interactions"
+  authors:
+    - given-names: "Rachita K"
+      family-names: "Kumar"
+    - given-names: "Nitin"
+      family-names: "Singh"
+    - given-names: "Sanjaay"
+      family-names: "Balakrishnan"
+    - given-names: "Ceth W."
+      family-names: "Parker"
+    - given-names: "Karthik"
+      family-names: "Raman"
+    - given-names: "Kasthuri"
+      family-names: "Venkateswaran"
+  journal: "Microbiome"
+  year: 2022
+  volume: "10"
+  start: "102"
+  doi: "10.1186/s40168-022-01279-y"
+
